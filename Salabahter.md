@@ -1,10 +1,9 @@
-````markdown
+
 # 📝 Virtual Environment Cheat Sheet (Windows & Linux/macOS)
 
 ## 1️⃣ Kreiranje virtualnog okruženja
 ```bash
 python -m venv venv
-````
 
 > `venv` je folder za okruženje (možeš promijeniti ime).
 
@@ -73,7 +72,3 @@ pip install -r requirements.txt
 ---
 
 ✅ Savjet: uvijek koristi **venv** za svaki projekt da ne bušiš globalni Python i da ti dependencies budu uredni.
-
-```
-
-```
